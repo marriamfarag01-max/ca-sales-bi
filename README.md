@@ -2,7 +2,7 @@
 
 Interactive Streamlit + Plotly dashboard for Canadian sales transactions (1999–2015), built for **BIDM Assignment 3**.
 
-**🔗 Live app:** `PASTE-YOUR-STREAMLIT-URL-HERE`
+**🔗 Live app:** **🔗 Live app:** https://ca-sales-bi-ntdhguuytclhptspfwb3sv.streamlit.app/
 
 ![Dashboard screenshot](screenshots/dashboard.jpg)
 
